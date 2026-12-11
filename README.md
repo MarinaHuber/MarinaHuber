@@ -6,5 +6,5 @@
 - 🌱 Currently learning ... Prompting effects
 - 👯 I’m looking to collaborate on ... new projects
 - 🤔 I’m looking for help with ... App flipping
-- 💬 Ask me about ... anything
+- 💬 Ask me about ... startup life
 
